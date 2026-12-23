@@ -417,50 +417,14 @@ tr.det td{background:#F7FBFB;text-align:left}
 .menu-btn{display:none;width:44px;height:44px;flex:none;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;place-items:center}
 .menu-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .sb-scrim{position:fixed;inset:0;background:rgba(12,59,57,.4);z-index:64}
-body[data-page="meta"] .kpis,body[data-page="adm"] .kpis,body[data-page="meta"] .period,body[data-page="adm"] .period{display:none}
-body[data-page="meta"] .top .in,body[data-page="adm"] .top .in{padding-block-end:30px}
+body[data-page="adm"] .kpis,body[data-page="adm"] .period{display:none}
+body[data-page="adm"] .top .in{padding-block-end:30px}
 @media (max-width:900px){
   .app{grid-template-columns:minmax(0,1fr)}
   .sb{position:fixed;left:0;top:0;bottom:0;height:auto;width:min(300px,86vw);z-index:66;transform:translateX(-102%);transition:transform .22s ease;box-shadow:20px 0 40px -20px rgba(0,0,0,.5)}
   .sb.open{transform:none}
   .menu-btn{display:grid}
 }
-/* ===== meta do orçamento ===== */
-.mt-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
-.mt-acts{display:flex;gap:8px;flex-wrap:wrap}
-table.mt{table-layout:fixed;min-width:660px}
-table.mt col:first-child{min-width:180px}
-table.mt td{padding:6px 6px;vertical-align:middle}
-table.mt input{font:600 15px var(--body);color:var(--ink);width:100%;min-width:0;border:1.5px solid var(--line);border-radius:8px;padding:7px 9px;text-align:right;background:#fff;font-variant-numeric:tabular-nums}
-table.mt input.nm{text-align:left;font-weight:600}
-table.mt input:focus{outline:none;border-color:var(--teal)}
-table.mt input.calc{background:var(--mist);border-color:transparent;color:var(--deep)}
-table.mt td.pc{text-align:right;font-size:13.5px;color:var(--muted)}
-table.mt .pc i{display:block;height:5px;border-radius:99px;background:var(--teal);max-width:100%}
-table.mt .pc span{display:block;width:100%;height:5px;margin-top:4px;border-radius:99px;background:#E3ECEB;overflow:hidden}
-table.mt tfoot td{font-weight:700;color:var(--ink);background:var(--ground);border-bottom:0;padding:11px 8px}
-table.mt .rm{all:unset;cursor:pointer;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:var(--soft);font-size:18px}
-table.mt .rm:hover{background:var(--badbg);color:var(--bad)}
-table.mt .rm:focus-visible{outline:3px solid var(--teal)}
-.mt-hint{font-size:13px;color:var(--muted);margin-top:10px;display:flex;gap:10px;align-items:center}
-.mt-hint .sw{flex:none;display:inline-block;width:28px;height:16px;border-radius:5px;background:var(--mist);border:1px solid #CFE7E5;vertical-align:middle}
-.mt-res{background:var(--abyss);color:#DDF3F1;border-radius:var(--r);padding:22px;display:grid;gap:14px;position:sticky;top:20px}
-.mt-res .lb{font-size:14px;font-weight:600;color:#9FD9D4}
-.mt-res .big{display:flex;align-items:baseline;gap:8px}
-.mt-res .big b{font:700 56px/1 var(--display);color:#fff;font-variant-numeric:tabular-nums}
-.mt-res .big span{font:600 18px var(--display);color:#9FD9D4}
-.mt-res .ex{font-size:13px;color:#BFE3E0;margin-top:-6px}
-.mt-res .cmp{border-top:1px solid rgba(255,255,255,.14);padding-top:12px;font-size:13.5px;line-height:1.5;color:#CFEAE7}
-.mt-res .cmp b{color:#fff}
-.mt-res .formula{font-size:13px;color:#BFE3E0;background:rgba(255,255,255,.06);border-radius:8px;padding:8px 10px;font-variant-numeric:tabular-nums}
-.mt-res .btn{justify-content:center}
-.mt-res .btn.pri{background:var(--teal);border-color:var(--teal)}
-.mt-res .btn.pri:hover{background:#00B8B0}
-.mt-res .btn:not(.pri){background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
-.mt-res .why2{font-size:12.5px;color:#F5D59A}
-.mt-res .why2:empty{display:none}
-.mt-empty{font-size:14px;color:#BFE3E0}
-@media (max-width:1100px){.mt-grid{grid-template-columns:1fr}.mt-res{position:static}}
 
 /* ================= visual limpo ================= */
 /* cabeçalho */
@@ -472,7 +436,7 @@ table.mt .rm:focus-visible{outline:3px solid var(--teal)}
 .period{background:transparent;box-shadow:none;padding:0;gap:10px}
 .period label{font:500 12.5px var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
 .period input{font:600 16px var(--body);border-color:var(--line);background:#fff}
-body[data-page="meta"] .top .in,body[data-page="adm"] .top .in{padding-block-end:4px}
+body[data-page="adm"] .top .in{padding-block-end:4px}
 /* 2. indicadores numa faixa só */
 .kpis{margin-top:16px;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .kpi{border:0;border-radius:0;box-shadow:none;grid-template-columns:1fr;padding:14px 20px;gap:2px}
@@ -535,6 +499,47 @@ th{font:600 12.5px var(--body);letter-spacing:0;text-transform:none;color:var(--
 .card{padding:22px 24px}
 main{padding-block:16px 40px}
 .sum{margin-bottom:12px}
+
+/* ===== gestão à vista ===== */
+.vis-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.vis-bar label{font-size:13px;color:var(--muted)}
+.vis-bar select{font:600 15px var(--body);color:var(--ink);border:1.5px solid var(--line);border-radius:9px;padding:7px 10px;background:#fff}
+.vis-bar select:focus{outline:none;border-color:var(--teal)}
+.vis-note{font-size:13px;color:var(--muted)}
+.vis-kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid var(--line);border-radius:var(--r);margin-bottom:16px;overflow:hidden}
+.vis-kpi:empty{display:none}
+.vis-kpi>div{padding:14px 20px;display:grid;gap:2px}
+.vis-kpi>div+div{border-left:1px solid var(--line)}
+.vis-kpi span{font-size:13px;color:var(--muted)}
+.vis-kpi b{font:700 26px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.vis-kpi small{font-size:12.5px;color:var(--muted)}
+.vis-card{padding:6px 8px;min-width:0;max-width:100%}
+.vis-card .tw{overflow-x:auto;max-width:100%}
+#p-visao{min-width:0;max-width:100%}
+table.vis{min-width:1060px}
+table.vis th{padding:0}
+table.vis td{padding:12px 10px;vertical-align:middle}
+table.vis td small{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+table.vis td:first-child{white-space:nowrap;min-width:170px}
+table.vis tbody td{padding-block:10px}
+.srt{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:5px;align-items:center;justify-content:flex-end;width:100%;padding:11px 10px;font:600 12.5px var(--body);color:var(--muted)}
+th.l .srt{justify-content:flex-start}
+.srt i{font-style:normal;font-size:10px;opacity:.45}
+.srt.on{color:var(--ink)} .srt.on i{opacity:1;color:var(--teal)}
+.srt:hover{color:var(--ink)} .srt:focus-visible{outline:3px solid var(--teal);outline-offset:-3px;border-radius:6px}
+.vrow{cursor:pointer} .vrow:hover td{background:#F7FAFA} .vrow:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
+.vrow.none td{color:var(--soft);font-size:13.5px} .vrow.none td b{color:var(--muted)}
+.pb{display:inline-flex;align-items:center;gap:8px;min-width:150px}
+.pb>span{flex:1;height:7px;border-radius:99px;background:#E3ECEB;overflow:hidden;min-width:60px}
+.pb i{display:block;height:100%;border-radius:99px;background:var(--teal)}
+.pb b{font-size:14px;min-width:46px;text-align:right}
+table.vis tfoot td{font-weight:700;color:var(--ink);background:var(--ground);padding:12px 10px}
+body[data-page="visao"] .kpis,body[data-page="visao"] .period{display:none}
+body[data-page="visao"] .top .in{padding-block-end:4px}
+@media (max-width:860px){.vis-kpi{grid-template-columns:1fr 1fr}.vis-kpi>div:nth-child(3){border-left:0}.vis-kpi>div:nth-child(n+3){border-top:1px solid var(--line)}}
+/* ===== premiados: filtro por mês e ordenação ===== */
+.dots i.sel{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--teal)}
+#pr-th th{padding:0}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -543,13 +548,13 @@ main{padding-block:16px 40px}
 <div class="app">
 <aside class="sb" id="sb" aria-label="Menu principal">
   <div class="sb-brand"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff"/><path d="M23 10.5A9 9 0 1 1 18.5 7.4" stroke="#00A39C" stroke-width="2.4"/><path d="M11 16l4 4 9-10" stroke="#00A39C" stroke-width="3"/></svg><div><b>Direção Positiva 2.0</b><small>Gestão de desempenho e reconhecimento</small></div></div>
+  <nav class="sb-nav" aria-label="Visão geral">
+    <button type="button" class="nav" id="t-visao" aria-controls="p-visao"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="7" height="7" rx="1.5"/><rect x="13.5" y="4" width="7" height="7" rx="1.5"/><rect x="3.5" y="13" width="7" height="7" rx="1.5"/><rect x="13.5" y="13" width="7" height="7" rx="1.5"/></svg><span><b>Gestão à vista</b><small>Todos os setores</small></span></button>
+  </nav>
   <div class="sb-setor"><label for="setorSel">Setor</label><select id="setorSel"></select></div>
-  <nav class="sb-nav" aria-label="Páginas">
-    <p class="sb-g">Programa</p>
+  <nav class="sb-nav" aria-label="Páginas do setor">
     <button type="button" class="nav" id="t-apu" aria-controls="p-apu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M15 5.5h3v15H6v-15h3"/><path d="m9 13 2 2 4-4.5"/></svg><span><b id="t-apu-l">Apuração</b><small id="t-apu-s">Lançar e conferir o mês</small></span></button>
     <button type="button" class="nav" id="t-hist" aria-controls="p-hist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-4 3 3 5-6"/></svg><span><b>Histórico</b><small>Evolução e premiados</small></span></button>
-    <p class="sb-g">Ferramentas</p>
-    <button type="button" class="nav" id="t-meta" aria-controls="p-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19.5h18"/><path d="M7 19.5V11h3v8.5M14 19.5V6h3v13.5"/><path d="M4 7.5 9 4l5 3 6-3.5"/></svg><span><b>Meta do orçamento</b><small>Meta geral dos modelos</small></span></button>
     <p class="sb-g" id="g-adm" hidden>Gestão</p>
     <button type="button" class="nav" id="t-adm" aria-controls="p-adm" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg><span><b>Administração</b><small>Setores e usuários</small></span></button>
   </nav>
@@ -736,28 +741,23 @@ main{padding-block:16px 40px}
   </div>
   <div id="sub-pes" class="pane" hidden>
     <div class="card">
-      <div class="tools"><input id="pr-q" type="search" placeholder="Buscar por nome ou matrícula" aria-label="Buscar motorista no histórico"><select id="pr-sort" aria-label="Ordenar"><option value="total">Maior valor recebido</option><option value="count">Mais meses premiado</option><option value="name">Nome</option></select><span class="cnt" id="pr-cnt"></span></div>
-      <div class="tw scroll"><table class="num"><thead><tr><th class="l">Motorista</th><th class="l">Matrícula</th><th>Meses premiado</th><th class="l">Linha do tempo</th><th>Total recebido</th><th class="l">Último prêmio</th></tr></thead><tbody id="pr-tb"></tbody></table></div>
+      <div class="tools"><input id="pr-q" type="search" placeholder="Buscar por nome ou matrícula" aria-label="Buscar motorista no histórico"><select id="pr-mes" aria-label="Filtrar por mês"></select><span class="cnt" id="pr-cnt"></span></div>
+      <div class="tw scroll"><table class="num"><thead id="pr-th"></thead><tbody id="pr-tb"></tbody></table></div>
     </div>
   </div>
   <div id="sub-mes" class="pane" hidden><div class="card"><div class="months" id="months"></div></div></div>
 </section>
 
-<!-- ===================== META DO ORÇAMENTO ===================== -->
-<section class="pane" id="p-meta" hidden>
-  <div class="mt-grid">
-    <div class="card">
-      <div class="ch"><div><div class="eyb">Ferramenta de apoio</div><h2>Meta geral a partir dos modelos</h2><p>Soma das KMs ÷ soma dos litros de todos os modelos. Não é salvo na planilha.</p></div>
-        <div class="mt-acts"><button type="button" class="btn" id="mt-add">Adicionar modelo</button><button type="button" class="btn" id="mt-clear">Limpar tabela</button></div></div>
-      <div class="tw scroll"><table class="mt num">
-        <colgroup><col><col style="width:122px"><col style="width:114px"><col style="width:104px"><col style="width:92px"><col style="width:40px"></colgroup>
-        <thead><tr><th class="l">Modelo do veículo</th><th>KM rodada</th><th>Litros</th><th>Média (km/l)</th><th>Parte da KM</th><th><span class="sr" style="position:absolute;left:-9999px">Remover</span></th></tr></thead>
-        <tbody id="mt-tb"></tbody>
-        <tfoot id="mt-ft"></tfoot>
-      </table></div>
-      <p class="mt-hint"><span class="sw" aria-hidden="true"></span>Preencha dois dos três números de cada modelo (KM, litros ou média). O terceiro é calculado e aparece com este fundo.</p>
-    </div>
-    <aside class="mt-res" id="mt-res" aria-live="polite"></aside>
+<!-- ===================== GESTÃO À VISTA ===================== -->
+<section class="pane" id="p-visao" hidden>
+  <div class="vis-bar">
+    <label for="vis-per">Período</label><select id="vis-per"></select>
+    <button type="button" class="btn sm" id="vis-reload">Atualizar</button>
+    <span class="vis-note" id="vis-note"></span>
+  </div>
+  <div class="vis-kpi" id="vis-kpi"></div>
+  <div class="card vis-card">
+    <div class="tw scroll"><table class="num vis"><thead id="vis-th"></thead><tbody id="vis-tb"></tbody><tfoot id="vis-tf"></tfoot></table></div>
   </div>
 </section>
 
@@ -938,7 +938,9 @@ window.DP_CONFIG = {
   const saveHist=()=>{ if(!SETOR) return; try{ localStorage.setItem(HK(),JSON.stringify({months:HIST.months,source:HIST.source,sheetUrl:HIST.sheetUrl})); }catch(e){} };
   const isSaved=k=>HIST.source!=='seed'&&!!HIST.months[k];
   const sig=ws=>(ws||[]).map(w=>w.m+':'+w.val).join('|');
-  const sameAsSaved=()=>isSaved(S.mesRef)&&!!R&&sig(HIST.months[S.mesRef].winners)===sig(R.winners);
+  const numSig=(a,b)=>['kmAb','res','meta','preco','bolsa'].every(k=>{ const x=+a[k], y=+b[k]; return (isNaN(x)&&isNaN(y))||Math.abs(x-y)<1e-6; });
+  const sameAsSaved=()=>{ if(!isSaved(S.mesRef)||!R||R.missing.length) return false; const m=HIST.months[S.mesRef];
+    return sig(m.winners)===sig(R.winners)&&numSig(m,{kmAb:R.P.kmAb,res:R.P.res,meta:R.P.meta,preco:R.P.preco,bolsa:R.bolsa}); };
   // julho e agosto gravados antes do ranking completo: mostra a relação oficial até a planilha recebê-la
   function withSeedRk(map){ const sd=seedMonths(); Object.keys(map).forEach(k=>{ const m=map[k], s=sd[k]; if(s&&s.rk&&!(m.rk&&m.rk.r&&m.rk.r.length)&&sig(m.winners)===sig(s.winners)){ m.rk=s.rk; m.regras=m.regras||s.regras; } }); return map; }
   withSeedRk(HIST.months);
@@ -960,7 +962,7 @@ window.DP_CONFIG = {
   const hhmm=()=>new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
   function applyRemote(j){
     const map=toMap(j.months), nk=Object.keys(map).length;
-    HIST.months=withSeedRk(map); HIST.source='drive';
+    HIST.months=withSeedRk(map); HIST.source='drive'; if(SETOR&&ALL_T){ ALL[SETOR.id]=HIST.months; if(PAGE==='visao') renderVisao(); }
     if(j.sheetUrl) HIST.sheetUrl=j.sheetUrl; saveHist();
     const sn=SETOR?SETOR.nome:''; sync('Atualizado às '+hhmm(),'ok'); $('sync-t').title=(nk?nk+(nk>1?' meses salvos':' mês salvo')+' em '+sn:'Nenhum mês salvo em '+sn);
     if(!S.tw&&!S.gc&&HIST.months[S.mesRef]&&(S.vals.kmAb===''||S.vals.kmAb==null)){ fillMonth(S.mesRef); syncInputs(); save(); }
@@ -1067,8 +1069,20 @@ window.DP_CONFIG = {
   $('redo-form').addEventListener('submit',e=>{ e.preventDefault(); const por=$('redo-por').value.trim(), mot=$('redo-mot').value.trim();
     if(!por||!mot){ $('redo-msg').textContent='Preencha o nome e o motivo.'; return; }
     const m=HIST.months[S.mesRef]; S.redo={key:S.mesRef,por,motivo:mot,em:new Date().toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'})};
-    S.exc=Object.assign({},(m.ajustes&&m.ajustes.exc)||{}); S.sec=secFromSaved(m); fillMonth(S.mesRef); REDO_ASK=false; $('redo-mot').value='';
-    S.step=(S.tw&&S.gc)?1:2; syncInputs(); save(); render(); toast((S.tw&&S.gc)?'Edição liberada':'Edição liberada. Carregue as planilhas do mês para refazer.'); });
+    const D=dataFromSaved(m);
+    S.exc=Object.assign({},(m.ajustes&&m.ajustes.exc)||(D?D.exc:{})); S.sec=secFromSaved(m); fillMonth(S.mesRef); REDO_ASK=false; $('redo-mot').value='';
+    if(D&&!(S.tw&&S.gc)){ S.tw=D.tw; S.gc=D.gc; S.twName='Dados salvos de '+mesLabel(S.mesRef)+' · '+D.tw.length+' motoristas'; S.gcName='Dados salvos de '+mesLabel(S.mesRef); LOAD={}; ERR={}; }
+    S.step=(S.tw&&S.gc)?3:2; syncInputs(); save(); render(); toast((S.tw&&S.gc)?'Edição liberada com os dados já lançados. Altere o que precisar.':'Edição liberada. Carregue as planilhas do mês para refazer.'); });
+  // remonta a telemetria e a gestão de consequências a partir do ranking gravado no mês
+  function dataFromSaved(m){ const rk=m&&m.rk; if(!rk||!rk.f||!rk.r||!rk.r.length) return null;
+    const ix={}; rk.f.forEach((k,i)=>ix[k]=i); const num=(a,k)=>{ const v=a[ix[k]]; return v==null||v===''?NaN:+v; };
+    const tw=[], gc={}, exc={}, base=['Elegível','Baixa KM','Adição manual','Linha seccionada'];
+    rk.r.forEach(a=>{ const st=String(a[ix.st]||''), mm=normM(a[ix.m]);
+      if((a[ix.pos]==null||a[ix.pos]==='')&&(st==='Adição manual'||st==='Linha seccionada')) return;   // fora da telemetria: volta pela adição manual
+      tw.push({m:mm,n:String(a[ix.n]||''),km:num(a,'km'),metaL:num(a,'metaL'),realL:num(a,'realL'),d:num(a,'d'),ec:num(a,'ec'),c:num(a,'c'),es:num(a,'es'),s:num(a,'s')});
+      const g=a[ix.g]; if(g!=null&&g!=='') gc[mm]=+g;
+      if(st&&!base.includes(st)) exc[mm]=st; });
+    return tw.length?{tw,gc,exc}:null; }
   $('redo-cancel').addEventListener('click',()=>{ S.redo=null; S.tw=null; S.gc=null; S.twName=''; S.gcName=''; S.exc={}; S.sec=SEC0(); LOAD={}; ERR={};
     fillMonth(S.mesRef); S.step=3; syncInputs(); save(); render(); toast('Edição cancelada. Mantido o resultado salvo.'); });
   let resetAsk=false;
@@ -1349,91 +1363,100 @@ window.DP_CONFIG = {
 
   /* ---------------- abas ---------------- */
   /* ---------------- menu lateral ---------------- */
-  const PAGES=['apu','hist','meta','adm'];
-  const TABS=()=>ADM()?PAGES:['apu','hist','meta'];
-  var PAGE='apu';
-  const HEADS={apu:['Apuração','Lançamento e conferência da premiação do mês'],hist:['Histórico','Evolução, premiados e meses salvos'],meta:['Meta do orçamento','Meta geral do setor a partir dos modelos de veículo'],adm:['Administração','Setores do programa e usuários do painel']};
+  const PAGES=['visao','apu','hist','adm'];
+  const TABS=()=>ADM()?PAGES:['visao','apu','hist'];
+  var PAGE='visao';
+  const HEADS={apu:['Apuração','Lançamento e conferência da premiação do mês'],hist:['Histórico','Evolução, premiados e meses salvos'],visao:['Gestão à vista','Comparativo dos resultados de todos os setores'],adm:['Administração','Setores do programa e usuários do painel']};
   function setPageHead(){ const h=HEADS[PAGE]||HEADS.apu, n=SETOR?SETOR.nome:'', ro=!ADM();
     const t=PAGE==='apu'&&ro?'Resultados':h[0], d=PAGE==='apu'&&ro?'Ganhadores e ranking de cada mês':h[1];
-    $('page-t').textContent=t; $('brand-sub').textContent=(n&&PAGE!=='adm'?n+' · ':'')+d;
-    document.title=t+' · Direção Positiva'+(n?' · '+n:''); }
+    $('page-t').textContent=t; $('brand-sub').textContent=(n&&PAGE!=='adm'&&PAGE!=='visao'?n+' · ':'')+d;
+    document.title=t+' · Direção Positiva'+(n&&PAGE!=='visao'?' · '+n:''); }
   function navOpen(on){ const sb=$('sb'); sb.classList.toggle('open',!!on); $('sb-scrim').hidden=!on; $('menu-btn').setAttribute('aria-expanded',String(!!on)); if(on) setTimeout(()=>{ const c=sb.querySelector('[aria-current="page"]'); if(c) c.focus(); },30); }
   $('menu-btn').addEventListener('click',()=>navOpen(true));
   $('sb-scrim').addEventListener('click',()=>{ navOpen(false); $('menu-btn').focus(); });
   document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&$('sb').classList.contains('open')){ navOpen(false); $('menu-btn').focus(); } });
-  function showTab(t){ if(!TABS().includes(t)) t='apu'; PAGE=t;
+  function showTab(t){ if(!TABS().includes(t)) t='visao'; PAGE=t;
     PAGES.forEach(k=>{ const b=$('t-'+k); if(k===t) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); $('p-'+k).hidden=k!==t; });
     document.body.dataset.page=t; setPageHead(); if($('sb').classList.contains('open')) navOpen(false);
-    if(t==='hist') renderHist(); if(t==='meta') renderMeta(); if(t==='adm') openAdm();
+    if(t==='hist') renderHist(); if(t==='visao') loadAll(false); if(t==='adm') openAdm();
     try{ localStorage.setItem('dp-aba',t); }catch(e){} }
   PAGES.forEach(k=>$('t-'+k).addEventListener('click',()=>{ const ch=PAGE!==k; showTab(k); if(ch) scrollTo({top:0,behavior:'auto'}); }));
 
-  /* ---------------- meta do orçamento (página de apoio, não é salva) ---------------- */
-  const MTS={};   // tabela de cada setor, só enquanto a página está aberta
-  let mtSeq=0;
-  const mtRow=()=>({id:++mtSeq,nome:'',km:'',lt:'',md:'',given:[],auto:''});
-  const mtData=()=>{ const k=SETOR?SETOR.id:'_'; return MTS[k]||(MTS[k]={rows:[mtRow(),mtRow(),mtRow()]}); };
-  // aceita 61000 · 61.000 · 61000,5 · 3,55 · 3.55
-  function mtNum(s,kind){ s=String(s==null?'':s).trim().replace(/\s|km\/l|km|l$/gi,''); if(!s) return NaN;
-    if(s.includes(',')) s=s.replace(/\./g,'').replace(',','.'); else if(kind!=='md'&&/^\d{1,3}(\.\d{3})+$/.test(s)) s=s.replace(/\./g,'');
-    const v=+s; return isFinite(v)?v:NaN; }
-  const mtFmt=(v,d)=>v.toLocaleString('pt-BR',{minimumFractionDigits:0,maximumFractionDigits:d});
-  const MT_F=['km','lt','md'], MT_D={km:2,lt:2,md:4};
-  function mtCalc(r){ const c=r.given.length===2?MT_F.find(f=>!r.given.includes(f)):'';
-    if(r.auto&&r.auto!==c) r[r.auto]='';
-    r.auto=c; if(!c) return;
-    const km=mtNum(r.km,'km'), lt=mtNum(r.lt,'lt'), md=mtNum(r.md,'md'); let v=NaN;
-    if(c==='lt'&&km>0&&md>0) v=km/md; else if(c==='md'&&km>0&&lt>0) v=km/lt; else if(c==='km'&&lt>0&&md>0) v=lt*md;
-    r[c]=isNaN(v)?'':mtFmt(v,MT_D[c]); }
-  const mtVals=r=>({km:mtNum(r.km,'km'),lt:mtNum(r.lt,'lt'),md:mtNum(r.md,'md')});
-  function mtTotals(){ const rows=mtData().rows, ok=rows.map(r=>({r,v:mtVals(r)})).filter(x=>x.v.km>0&&x.v.lt>0);
-    const km=ok.reduce((a,x)=>a+x.v.km,0), lt=ok.reduce((a,x)=>a+x.v.lt,0);
-    const meds=ok.map(x=>x.v.km/x.v.lt), simples=meds.length?meds.reduce((a,b)=>a+b,0)/meds.length:NaN;
-    return {ok,km,lt,meta:lt>0?km/lt:NaN,simples,n:ok.length}; }
-  function renderMeta(){
-    const D=mtData();
-    $('mt-tb').innerHTML=D.rows.map((r,i)=>'<tr data-id="'+r.id+'"><td><input class="nm" data-f="nome" value="'+esc(r.nome)+'" placeholder="Ex.: '+(['O-500 RS','OF-1721','Sprinter 515'][i%3])+'" aria-label="Modelo do veículo, linha '+(i+1)+'" autocomplete="off"></td>'+
-      MT_F.map(f=>'<td><input data-f="'+f+'" inputmode="decimal" autocomplete="off" value="'+esc(r[f])+'" class="'+(r.auto===f?'calc':'')+'" aria-label="'+({km:'KM rodada',lt:'Litros',md:'Média em km por litro'}[f])+', linha '+(i+1)+'"'+(r.auto===f?' title="Calculado a partir dos outros dois"':'')+'></td>').join('')+
-      '<td class="pc" data-pc></td><td><button type="button" class="rm" data-rm aria-label="Remover linha '+(i+1)+'" title="Remover">×</button></td></tr>').join('');
-    mtRefresh();
+  /* ---------------- gestão à vista (todos os setores) ---------------- */
+  const ALL={}; let ALL_T=0, ALL_ERR=[], ALL_LOAD=false;
+  const VIS={per:'',sort:'pct',dir:-1};
+  // motoristas do mês = todos do ranking da telemetria (a adição manual de fora da telemetria não conta)
+  function rkCount(m){ const rk=m&&m.rk; if(!rk||!rk.r||!rk.f) return NaN; const ip=rk.f.indexOf('pos'); return rk.r.filter(a=>a[ip]!=null&&a[ip]!=='').length; }
+  async function loadAll(force){
+    if(!USER) return;
+    const sets=SETORES.filter(s=>s.ativo);
+    if(IN_CLAUDE){ sets.forEach(s=>ALL[s.id]=(CLAUDE_DATA&&CLAUDE_DATA.months[s.id])||{}); ALL_T=Date.now(); renderVisao(); return; }
+    if(!force&&ALL_T&&Date.now()-ALL_T<180000){ renderVisao(); return; }
+    ALL_LOAD=true; renderVisao();
+    const got=await Promise.all(sets.map(s=>api({action:'list',setor:s.id}).then(j=>[s,j.months,null],e=>[s,null,e])));
+    ALL_ERR=[];
+    got.forEach(([s,ms,e])=>{ if(ms){ const o={}; ms.forEach(m=>o[m.key]=m); ALL[s.id]=o; } else if(!e||!e.auth) ALL_ERR.push(s.nome); });
+    ALL_T=Date.now(); ALL_LOAD=false; renderVisao();
   }
-  // atualiza só os números calculados, sem redesenhar os campos (não perde o cursor)
-  function mtRefresh(){
-    const D=mtData(), T=mtTotals(), rows=$('mt-tb').querySelectorAll('tr');
-    rows.forEach(tr=>{ const r=D.rows.find(x=>x.id===+tr.dataset.id); if(!r) return;
-      MT_F.forEach(f=>{ const inp=tr.querySelector('input[data-f="'+f+'"]'); inp.classList.toggle('calc',r.auto===f); if(r.auto===f){ inp.value=r[f]; inp.title='Calculado a partir dos outros dois'; } else inp.removeAttribute('title'); });
-      const v=mtVals(r), p=v.km>0&&v.lt>0&&T.km>0?v.km/T.km:NaN;
-      tr.querySelector('[data-pc]').innerHTML=isNaN(p)?'—':fmt(p*100,1)+'%<span><i style="width:'+(p*100).toFixed(1)+'%"></i></span>'; });
-    $('mt-ft').innerHTML='<tr><td class="l">Total'+(T.n?' <small style="font-weight:500;color:var(--muted)">'+T.n+(T.n>1?' modelos':' modelo')+'</small>':'')+'</td><td>'+(T.n?mtFmt(T.km,2):'—')+'</td><td>'+(T.n?mtFmt(T.lt,2):'—')+'</td><td>'+(T.n?fmt(T.meta,4):'—')+'</td><td>'+(T.n?'100%':'')+'</td><td></td></tr>';
-    const R=$('mt-res'), mes=S.mesRef?mesLabel(S.mesRef):'';
-    if(!T.n){ R.innerHTML='<div class="lb">Meta geral do setor</div><p class="mt-empty">Preencha pelo menos um modelo com dois números (KM, litros ou média) para ver a meta geral.</p>'; return; }
-    const m2=Math.round(T.meta*100)/100, dif=T.simples-T.meta;
-    const blk=!ADM()?'':!SETOR?'Escolha o setor no menu.':!S.mesRef?'Escolha o mês na página Apuração para usar esta meta.':isLocked()?mes+' está fechado. Para mudar a meta, use “Refazer apuração”.':'';
-    R.innerHTML='<div class="lb">Meta geral'+(SETOR?' · '+esc(SETOR.nome):'')+'</div>'+
-      '<div class="big"><b>'+fmt(T.meta,2)+'</b><span>km/l</span></div><p class="ex">Valor exato: '+fmt(T.meta,4)+' km/l</p>'+
-      '<div class="formula">'+mtFmt(T.km,2)+' km ÷ '+mtFmt(T.lt,2)+' L</div>'+
-      (T.n>1?'<p class="cmp">A média simples das médias daria <b>'+fmt(T.simples,2)+' km/l</b>, '+(Math.abs(dif)<0.005?'praticamente igual neste caso.':(dif>0?fmt(dif,2)+' acima':fmt(-dif,2)+' abaixo')+' da meta correta, porque não leva em conta quanto cada modelo roda.')+'</p>':'')+
-      (ADM()?'<button type="button" class="btn pri" id="mt-use"'+(blk?' disabled':'')+'>Usar '+fmt(m2,2)+' km/l como meta'+(mes?' de '+mes:'')+'</button><p class="why2">'+esc(blk)+'</p>':'')+
-      '<button type="button" class="btn" id="mt-copy">Copiar tabela para o Excel</button>';
+  function visAgg(s,per){
+    const ms=ALL[s.id]||{};
+    if(per.startsWith('ano:')){ const y=per.slice(4), L=Object.keys(ms).filter(k=>k.slice(0,4)===y).sort().map(k=>ms[k]);
+      if(!L.length) return {s,none:true};
+      const sum=f=>L.reduce((a,m)=>a+(+m[f]||0),0), km=sum('kmAb'), lR=sum('litrosReal'), lM=sum('litrosMeta'), mot=L.reduce((a,m)=>a+(rkCount(m)||0),0), n=sum('n');
+      return {s,meses:L.length,first:L[0].key,last:L[L.length-1].key,meta:lM>0?km/lM:NaN,res:lR>0?km/lR:NaN,econL:sum('econL'),econR:sum('econR'),bolsa:sum('bolsa'),mot,n,total:sum('total'),pct:mot>0?n/mot:NaN,motMed:mot/L.length}; }
+    const m=ms[per]; if(!m) return {s,none:true};
+    const mot=rkCount(m);
+    return {s,meses:1,key:per,salvoEm:m.salvoEm,meta:+m.meta,res:+m.res,econL:+m.econL,econR:+m.econR,bolsa:+m.bolsa,mot,n:+m.n||0,total:+m.total||0,pct:mot>0?(+m.n||0)/mot:NaN};
   }
-  $('mt-tb').addEventListener('input',e=>{ const inp=e.target, tr=inp.closest('tr'); if(!tr) return; const r=mtData().rows.find(x=>x.id===+tr.dataset.id), f=inp.dataset.f; if(!r||!f) return;
-    r[f]=inp.value; if(f==='nome') return mtRefresh();
-    r.given=r.given.filter(x=>x!==f); if(inp.value.trim()!==''){ if(r.given.length>=2){ const i=r.given.findIndex(x=>x!=='km'); r.given.splice(i<0?0:i,1); } r.given.push(f); }   // a KM rodada é a referência: é a última a ser recalculada
-    if(r.auto===f) r.auto='';
-    mtCalc(r); mtRefresh(); });
-  $('mt-tb').addEventListener('click',e=>{ const b=e.target.closest('[data-rm]'); if(!b) return; const D=mtData(), id=+b.closest('tr').dataset.id;
-    D.rows=D.rows.filter(x=>x.id!==id); if(!D.rows.length) D.rows.push(mtRow()); renderMeta(); });
-  $('mt-add').addEventListener('click',()=>{ mtData().rows.push(mtRow()); renderMeta(); const ins=$('mt-tb').querySelectorAll('input.nm'); ins[ins.length-1].focus(); });
-  $('mt-clear').addEventListener('click',()=>{ const D=mtData(); if(D.rows.some(r=>r.nome||r.km||r.lt||r.md)&&!$('mt-clear').dataset.ok){ $('mt-clear').dataset.ok='1'; $('mt-clear').textContent='Confirmar limpeza'; setTimeout(()=>{ delete $('mt-clear').dataset.ok; $('mt-clear').textContent='Limpar tabela'; },3000); return; }
-    delete $('mt-clear').dataset.ok; $('mt-clear').textContent='Limpar tabela'; D.rows=[mtRow(),mtRow(),mtRow()]; renderMeta(); toast('Tabela limpa'); });
-  $('mt-res').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const T=mtTotals(); if(!T.n) return;
-    if(b.id==='mt-use'){ if(!ADM()||!S.mesRef||isLocked()) return; const m2=Math.round(T.meta*100)/100;
-      S.vals.meta=m2; save(); syncInputs(); render(); showTab('apu'); goStep(1); toast('Meta de '+mesLabel(S.mesRef)+': '+fmt(m2,2)+' km/l'); }
-    if(b.id==='mt-copy'){ const n=v=>mtFmt(v,4).replace(/\./g,'');
-      const lines=['Modelo\tKM rodada\tLitros\tMédia (km/l)'].concat(T.ok.map(x=>[x.r.nome||'(sem nome)',n(x.v.km),n(x.v.lt),n(x.v.km/x.v.lt)].join('\t')),['Total do setor\t'+n(T.km)+'\t'+n(T.lt)+'\t'+n(T.meta)]);
-      const txt=lines.join('\n'), done=()=>toast('Tabela copiada. Cole no Excel com Ctrl+V');
-      const fb=()=>{ const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(err){ toast('Não consegui copiar'); } ta.remove(); };
-      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done).catch(fb); else fb(); } });
+  const VCOLS=[['nome','Setor','l'],['meta','Meta (km/l)'],['res','Resultado (km/l)'],['var','Frente à meta'],['mot','Motoristas'],['n','Premiados'],['pct','% premiados','l'],['total','Total pago'],['bolsa','Bolsa'],['econR','Valor economizado'],['econL','Economia (L)']];
+  function renderVisao(){
+    if(!$('vis-tb')) return;
+    const sets=SETORES.filter(s=>s.ativo), ks=new Set();
+    sets.forEach(s=>Object.keys(ALL[s.id]||{}).forEach(k=>ks.add(k)));
+    const months=[...ks].sort().reverse(), years=[...new Set(months.map(k=>k.slice(0,4)))];
+    const valid=months.includes(VIS.per)||(VIS.per.startsWith('ano:')&&years.includes(VIS.per.slice(4)));
+    if(!valid) VIS.per=months[0]||'';
+    const ano=VIS.per.startsWith('ano:');
+    $('vis-per').innerHTML=months.length?'<optgroup label="Mês">'+months.map(k=>'<option value="'+k+'">'+mesLabel(k).replace('/','/20')+'</option>').join('')+'</optgroup><optgroup label="Acumulado">'+years.map(y=>'<option value="ano:'+y+'">Acumulado de '+y+'</option>').join('')+'</optgroup>':'<option value="">Sem meses salvos</option>';
+    $('vis-per').value=VIS.per; $('vis-per').disabled=!months.length;
+    const perTxt=!VIS.per?'':ano?'acumulado de '+VIS.per.slice(4):mesLabel(VIS.per).replace('/','/20');
+    $('vis-note').textContent=ALL_LOAD?'Lendo os resultados de todos os setores…':(ALL_ERR.length?'Não consegui ler: '+ALL_ERR.join(', ')+'. Use Atualizar.':(ano?'Soma dos meses lançados no ano. Resultado e meta ponderados pela KM; motoristas e % premiados contam cada motorista em cada mês.':'Clique em um setor para abrir a apuração do mês.'));
+    const rows=sets.map(s=>visAgg(s,VIS.per||'_'));
+    rows.forEach(r=>{ if(!r.none) r.var=r.meta>0?r.res/r.meta-1:NaN; });
+    const has=rows.filter(r=>!r.none), none=rows.filter(r=>r.none);
+    const sk=VIS.sort, dir=VIS.dir, val=r=>sk==='nome'?r.s.nome:r[sk];
+    has.sort((a,b)=>{ const x=val(a), y=val(b); if(sk==='nome') return dir*String(x).localeCompare(String(y),'pt-BR'); const xa=isNaN(x)?-Infinity:x, ya=isNaN(y)?-Infinity:y; return dir*(xa-ya)||a.s.nome.localeCompare(b.s.nome,'pt-BR'); });
+    none.sort((a,b)=>a.s.nome.localeCompare(b.s.nome,'pt-BR'));
+    // resumo
+    const T=has.reduce((a,r)=>{ ['econL','econR','bolsa','mot','n','total'].forEach(k=>a[k]+=(+r[k]||0)); return a; },{econL:0,econR:0,bolsa:0,mot:0,n:0,total:0});
+    const nOk=has.filter(r=>r.res>=r.meta).length, f0=v=>fmt(v,0);
+    $('vis-kpi').innerHTML=!VIS.per?'':
+      '<div><span>Setores com apuração</span><b>'+has.length+' de '+sets.length+'</b><small>'+nOk+(nOk===1?' atingiu':' atingiram')+' a meta</small></div>'+
+      '<div><span>Valor economizado</span><b>'+brl(T.econR)+'</b><small>'+f0(T.econL)+' L de diesel</small></div>'+
+      '<div><span>Premiados</span><b>'+f0(T.n)+'</b><small>'+(T.mot?fmt(T.n/T.mot*100,1)+'% de '+f0(T.mot)+(ano?' motoristas-mês':' motoristas'):'—')+'</small></div>'+
+      '<div><span>Total pago</span><b>'+brl(T.total)+'</b><small>bolsa de '+brl(T.bolsa)+'</small></div>';
+    // tabela
+    $('vis-th').innerHTML='<tr>'+VCOLS.map(([k,l,c])=>{ const on=sk===k; return '<th class="'+(c||'')+'" aria-sort="'+(on?(dir>0?'ascending':'descending'):'none')+'"><button type="button" class="srt'+(on?' on':'')+'" data-k="'+k+'">'+(k==='mot'&&ano?'Motoristas-mês':l)+'<i aria-hidden="true">'+(on?(dir>0?'▲':'▼'):'↕')+'</i></button></th>'; }).join('')+'</tr>';
+    const maxP=Math.max(0.0001,...has.map(r=>isNaN(r.pct)?0:r.pct));
+    const d2=v=>isNaN(v)?'—':fmt(v,2), pctCell=r=>isNaN(r.pct)?'—':'<span class="pb"><span><i style="width:'+(r.pct/maxP*100).toFixed(1)+'%"></i></span><b>'+fmt(r.pct*100,1)+'%</b></span>';
+    const varCell=r=>isNaN(r.var)?'—':'<span class="pill '+(r.var>=0?'ok':'bad')+'">'+(r.var>=0?'+':'−')+fmt(Math.abs(r.var)*100,1)+'%</span>';
+    $('vis-tb').innerHTML=ALL_LOAD&&!has.length?'<tr><td colspan="11" class="empty">Lendo os resultados…</td></tr>':
+      has.map(r=>'<tr class="vrow" tabindex="0" data-s="'+esc(r.s.id)+'"><td class="l"><b>'+esc(r.s.nome)+'</b><small>'+(ano?r.meses+(r.meses>1?' meses':' mês')+' · '+mesLabel(r.first,true)+(r.meses>1?' a '+mesLabel(r.last,true):''):(r.salvoEm?'Salvo em '+esc(String(r.salvoEm).split(',')[0]):''))+'</small></td>'+
+        '<td>'+d2(r.meta)+'</td><td><b>'+d2(r.res)+'</b></td><td>'+varCell(r)+'</td><td>'+(isNaN(r.mot)?'—':f0(r.mot))+'</td><td><b>'+f0(r.n)+'</b></td><td class="l">'+pctCell(r)+'</td><td><b>'+brl(r.total)+'</b></td>'+
+        '<td>'+(isNaN(r.bolsa)?'—':brl(r.bolsa))+'</td><td>'+(isNaN(r.econR)?'—':brl(r.econR))+'</td><td>'+(isNaN(r.econL)?'—':f0(r.econL))+'</td></tr>').join('')+
+      none.map(r=>'<tr class="vrow none" tabindex="0" data-s="'+esc(r.s.id)+'"><td class="l"><b>'+esc(r.s.nome)+'</b></td><td colspan="10" class="l">'+(VIS.per?'Sem apuração '+(ano?'em '+VIS.per.slice(4):'em '+perTxt):'Nenhum mês salvo')+'</td></tr>').join('')||'<tr><td colspan="11" class="empty">Nenhum setor ativo.</td></tr>';
+    $('vis-tf').innerHTML=has.length>1?'<tr><td class="l">Todos os setores</td><td></td><td></td><td></td><td>'+f0(T.mot)+'</td><td>'+f0(T.n)+'</td><td class="l">'+(T.mot?'<b>'+fmt(T.n/T.mot*100,1)+'%</b>':'—')+'</td><td>'+brl(T.total)+'</td><td>'+brl(T.bolsa)+'</td><td>'+brl(T.econR)+'</td><td>'+f0(T.econL)+'</td></tr>':'';
+  }
+  $('vis-per').addEventListener('change',e=>{ VIS.per=e.target.value; renderVisao(); });
+  $('vis-reload').addEventListener('click',()=>loadAll(true));
+  $('vis-th').addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k; if(VIS.sort===k) VIS.dir=-VIS.dir; else { VIS.sort=k; VIS.dir=k==='nome'?1:-1; } renderVisao(); });
+  function openSetorFromVis(id){ const s=SETORES.find(x=>x.id===id); if(!s) return; const per=VIS.per;
+    if(!SETOR||SETOR.id!==id) setSetor(id);
+    if(per&&!per.startsWith('ano:')&&(ALL[id]||{})[per]){ if(S.mesRef!==per&&!(S.tw||S.gc)){ $('mesRef').value=per; $('mesRef').dispatchEvent(new Event('input')); } showTab('apu'); }
+    else showTab('hist');
+    scrollTo({top:0,behavior:'auto'}); }
+  $('vis-tb').addEventListener('click',e=>{ const tr=e.target.closest('tr.vrow'); if(tr) openSetorFromVis(tr.dataset.s); });
+  $('vis-tb').addEventListener('keydown',e=>{ if(e.key!=='Enter'&&e.key!==' ') return; const tr=e.target.closest('tr.vrow'); if(tr){ e.preventDefault(); openSetorFromVis(tr.dataset.s); } });
 
   /* ---------------- histórico ---------------- */
   function aggregatePeople(months){ const map={}; Object.keys(months).sort().forEach(k=>(months[k].winners||[]).forEach(w=>{ const p=map[w.m]||(map[w.m]={m:w.m,n:w.n,list:[],total:0}); p.n=w.n||p.n; p.list.push({key:k,pos:w.pos,val:w.val,sec:w.sec}); p.total+=w.val; }));
@@ -1469,19 +1492,28 @@ window.DP_CONFIG = {
       chart($('ch-n'),keys.map(k=>({l:mesLabel(k,true),full:mesLabel(k),v:HIST.months[k].n||0})),v=>fmt(v,0),v=>fmt(v,0),'bar');
       const f2=(v,d)=>isNaN(v)?'—':fmt(v,d);
       $('evo-tb').innerHTML=keys.map(k=>{ const m=HIST.months[k]; return '<tr><td class="l"><b>'+mesLabel(k)+'</b></td><td>'+f2(m.meta,2)+'</td><td>'+f2(m.res,2)+'</td><td>'+f2(m.econL,0)+'</td><td>'+(isNaN(m.econR)?'—':brl(m.econR))+'</td><td>'+(isNaN(m.bolsa)?'—':brl(m.bolsa))+'</td><td>'+m.n+'</td><td>'+brl(m.total||0)+'</td></tr>'; }).join('')||'<tr><td colspan="8" class="empty">Ainda não há meses salvos.</td></tr>'; }
-    if(SUB==='pes'){ const q=lowk($('pr-q').value), so=$('pr-sort').value;
-      let rows=people.filter(p=>!q||lowk(p.n).includes(q)||p.m.includes(q));
-      rows.sort(so==='count'?(a,b)=>b.count-a.count||b.total-a.total:so==='name'?(a,b)=>a.n.localeCompare(b.n,'pt-BR'):(a,b)=>b.total-a.total||b.count-a.count);
-      $('pr-cnt').textContent=rows.length+' motoristas';
+    if(SUB==='pes'){ const q=lowk($('pr-q').value);
+      if(PR.mes&&!keys.includes(PR.mes)) PR.mes='';
+      $('pr-mes').innerHTML='<option value="">Todos os meses</option>'+keys.slice().reverse().map(k=>'<option value="'+k+'">Premiados em '+mesLabel(k).replace('/','/20')+'</option>').join(''); $('pr-mes').value=PR.mes;
+      const fm=PR.mes; if(PR.sort==='mval'&&!fm) PR.sort='total';
+      let rows=people.filter(p=>(!q||lowk(p.n).includes(q)||p.m.includes(q))&&(!fm||p.list.some(x=>x.key===fm)));
+      rows.forEach(p=>{ const w=fm&&p.list.find(x=>x.key===fm); p.mval=w?w.val:0; p.mpos=w?w.pos:0; });
+      const so=PR.sort, d=PR.dir, cmp={name:(a,b)=>a.n.localeCompare(b.n,'pt-BR'),m:(a,b)=>(+a.m||0)-(+b.m||0)||a.m.localeCompare(b.m),count:(a,b)=>a.count-b.count,total:(a,b)=>a.total-b.total,last:(a,b)=>a.last<b.last?-1:a.last>b.last?1:0,mval:(a,b)=>a.mval-b.mval||b.mpos-a.mpos}[so];
+      rows.sort((a,b)=>d*cmp(a,b)||b.total-a.total||a.n.localeCompare(b.n,'pt-BR'));
+      const TH=[['name','Motorista','l'],['m','Matrícula','l'],['count','Meses premiado'],[null,'Linha do tempo','l'],['total','Total recebido']].concat(fm?[['mval','Prêmio em '+mesLabel(fm)]]:[['last','Último prêmio','l']]);
+      $('pr-th').innerHTML='<tr>'+TH.map(([k,l,c])=>{ const on=k&&so===k; return '<th class="'+(c||'')+'"'+(k?' aria-sort="'+(on?(d>0?'ascending':'descending'):'none')+'"':'')+'>'+(k?'<button type="button" class="srt'+(on?' on':'')+'" data-k="'+k+'">'+l+'<i aria-hidden="true">'+(on?(d>0?'▲':'▼'):'↕')+'</i></button>':'<span class="srt" style="cursor:default">'+l+'</span>')+'</th>'; }).join('')+'</tr>';
+      $('pr-cnt').textContent=rows.length+(rows.length===1?' motorista':' motoristas')+(fm?' premiados em '+mesLabel(fm):'');
       $('pr-tb').innerHTML=rows.map(p=>{ const won={}; p.list.forEach(x=>won[x.key]=x);
-        const dots='<span class="dots" aria-label="'+p.count+' de '+keys.length+' meses">'+keys.map(k=>'<i class="'+(won[k]?'on':'')+'" title="'+mesLabel(k)+(won[k]?' · '+brl(won[k].val):' · não premiado')+'"></i>').join('')+'</span>';
+        const dots='<span class="dots" aria-label="'+p.count+' de '+keys.length+' meses">'+keys.map(k=>'<i class="'+(won[k]?'on':'')+(k===fm?' sel':'')+'" title="'+mesLabel(k)+(won[k]?' · '+brl(won[k].val):' · não premiado')+'"></i>').join('')+'</span>';
         const det=openP===p.m?'<tr class="det"><td colspan="6"><div class="det-list">'+p.list.map(x=>'<span><b>'+mesLabel(x.key)+'</b> · '+x.pos+'º · '+brl(x.val)+(x.sec?' · adição manual':'')+'</span>').join('')+'</div></td></tr>':'';
-        return '<tr class="pr-row" tabindex="0" data-m="'+esc(p.m)+'" aria-expanded="'+(openP===p.m)+'"><td class="l"><b>'+esc(titleCase(p.n))+'</b></td><td class="l">'+esc(p.m)+'</td><td><b>'+p.count+'</b></td><td class="l">'+dots+'</td><td><b>'+brl(p.total)+'</b></td><td class="l">'+mesLabel(p.last)+'</td></tr>'+det; }).join('')||'<tr><td colspan="6" class="empty">Nenhum motorista encontrado.</td></tr>';
+        return '<tr class="pr-row" tabindex="0" data-m="'+esc(p.m)+'" aria-expanded="'+(openP===p.m)+'"><td class="l"><b>'+esc(titleCase(p.n))+'</b></td><td class="l">'+esc(p.m)+'</td><td><b>'+p.count+'</b></td><td class="l">'+dots+'</td><td><b>'+brl(p.total)+'</b></td>'+(fm?'<td><b>'+brl(p.mval)+'</b><small style="display:block;color:var(--muted);font-size:12px">'+p.mpos+'º lugar</small></td>':'<td class="l">'+mesLabel(p.last)+'</td>')+'</tr>'+det; }).join('')||'<tr><td colspan="6" class="empty">Nenhum motorista encontrado.</td></tr>';
       $('pr-tb').querySelectorAll('tr.pr-row').forEach(tr=>{ const t=()=>{ openP=openP===tr.dataset.m?null:tr.dataset.m; renderHist(); }; tr.addEventListener('click',t); tr.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); t(); } }); }); }
     if(SUB==='mes'){ $('months').innerHTML=keys.slice().reverse().map(k=>{ const m=HIST.months[k]; return '<button type="button" class="mcard" data-k="'+k+'"><b>'+mesLabel(k).replace('/','/20')+'</b><span>Bolsa <em>'+(isNaN(m.bolsa)?'—':brl(m.bolsa))+'</em></span><span>'+m.n+' premiados · '+brl(m.total||0)+'</span><span>'+esc(m.salvoEm||'')+'</span></button>'; }).join('')||'<p class="empty">Nenhum mês salvo ainda.</p>';
       $('months').querySelectorAll('.mcard').forEach(b=>b.addEventListener('click',()=>{ $('mesRef').value=b.dataset.k; $('mesRef').dispatchEvent(new Event('input')); showTab('apu'); })); }
   }
-  $('pr-q').addEventListener('input',renderHist); $('pr-sort').addEventListener('change',renderHist);
+  const PR={mes:'',sort:'total',dir:-1};
+  $('pr-q').addEventListener('input',renderHist); $('pr-mes').addEventListener('change',e=>{ PR.mes=e.target.value; if(PR.mes){ PR.sort='mval'; PR.dir=-1; } else if(PR.sort==='mval') PR.sort='total'; renderHist(); });
+  $('pr-th').addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k; if(PR.sort===k) PR.dir=-PR.dir; else { PR.sort=k; PR.dir=(k==='name'||k==='m')?1:-1; } renderHist(); });
 
   /* ---------------- perfil de consulta ---------------- */
   const RES_SUB=$('res-sub').textContent;
@@ -1523,7 +1555,7 @@ window.DP_CONFIG = {
     LOAD={}; ERR={}; REDO_ASK=false; saveMsg('');
     if(!S.tw&&!S.gc&&HIST.months[S.mesRef]){ fillMonth(S.mesRef); S.step=3; }
     if(!$('drawer').hidden) closeDriver();
-    brandSector(); setorOpts(); syncInputs(); save(); render(); renderHist(); renderMeta(); loadHist(false);
+    brandSector(); setorOpts(); syncInputs(); save(); render(); renderHist(); loadHist(false);
   }
   $('setorSel').addEventListener('change',e=>{ setSetor(e.target.value); if(SETOR) toast('Setor: '+SETOR.nome); });
 
@@ -1543,7 +1575,7 @@ window.DP_CONFIG = {
     let want='', aba=''; try{ want=localStorage.getItem(SETKEY)||''; aba=localStorage.getItem('dp-aba')||''; }catch(e){}
     SETOR=null; setSetor(want);
     if(!SETORES.length) sync(ADM()?'Nenhum setor cadastrado. Cadastre o primeiro na aba Administração.':'Nenhum setor liberado para o seu usuário. Fale com um administrador.','err');
-    showTab(aba||'apu');
+    ALL_T=0; Object.keys(ALL).forEach(k=>delete ALL[k]); showTab('visao');
   }
   function endSession(msg){
     if(SETOR) save();
